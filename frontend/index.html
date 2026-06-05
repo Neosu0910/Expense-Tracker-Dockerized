@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>記帳本</h1>
+
+    <form id="expense-form">
+      <input type="text" id="name" placeholder="花費名稱" required />
+      <input type="number" id="cost" placeholder="金額" step="0.01" min="0" required />
+      <button type="submit">新增</button>
+    </form>
+
+    <div class="total">
+      總計：<span id="total">0</span> 元
+    </div>
+
+    <ul id="expense-list"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
